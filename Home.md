@@ -4,6 +4,7 @@ sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用�
 在此感谢前人所做的基础性开发。
 
 ## * [基本说明](https://github.com/sudathesis/sudathesis/wiki/%E5%9F%BA%E6%9C%AC%E8%AF%B4%E6%98%8E)
+###[少时诵诗书](https://github.com/sudathesis/sudathesis/wiki/%E5%9F%BA%E6%9C%AC%E8%AF%B4%E6%98%8E#%E7%B3%BB%E7%BB%9F%E8%A6%81%E6%B1%82)
 ## * [文件介绍](https://github.com/sudathesis/sudathesis/wiki/%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 ## * [格式定义](https://github.com/sudathesis/sudathesis/wiki/%E6%A0%BC%E5%BC%8F%E5%AE%9A%E4%B9%89)
 ### [字体字号](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7)
