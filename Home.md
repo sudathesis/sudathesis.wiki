@@ -2,3 +2,6 @@
 sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用于科技类论文的写作需求，所以基于中国科学院大学ucasthesis(莫晃锐版)进行修改，其中大部分底层代码和逻辑继承前者，所做修改工作只是将其适用于苏州大学学位论文排版格式要求。
 当前sudathesis 模板满足最新的苏州大学学位论文撰写要求和封面设定。sudathesis 的目标在于提高学位论文的撰写速度，利用LATEX 格式与内容分离的特征，模板将格式设计好后，作者可只需关注论文内容。因为ucasthesis(莫晃锐版)的代码结构一致，注解详细，很大程度上降低了修改要求。
 在此感谢前人所做的基础性开发。
+
+# * [基本说明](https://github.com/sudathesis/sudathesis/wiki/%E5%9F%BA%E6%9C%AC%E8%AF%B4%E6%98%8E)
+# * [文件介绍](https://github.com/sudathesis/sudathesis/wiki/%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
