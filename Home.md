@@ -10,7 +10,7 @@ sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用�
 ### * [文件介绍](https://github.com/sudathesis/sudathesis/wiki/%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 ### * [格式定义](https://github.com/sudathesis/sudathesis/wiki/%E6%A0%BC%E5%BC%8F%E5%AE%9A%E4%B9%89)
 > #### [字体字号](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7)
-> #### [表格设置](https://github.com/sudathesis/sudathesis/wiki/%E6%8F%92%E5%85%A5%E8%A1%A8%E6%A0%BC)
+> #### [表格设置](https://github.com/sudathesis/sudathesis/wiki/%E8%A1%A8%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 > #### [插入图片](https://github.com/sudathesis/sudathesis/wiki/%E6%8F%92%E5%85%A5%E5%9B%BE%E7%89%87)
 > #### [插入公式](https://github.com/sudathesis/sudathesis/wiki/%E6%8F%92%E5%85%A5%E5%85%AC%E5%BC%8F)
 > #### [数学环境](https://github.com/sudathesis/sudathesis/wiki/%E6%95%B0%E5%AD%A6%E7%8E%AF%E5%A2%83)
