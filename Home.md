@@ -11,6 +11,7 @@ sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用�
 > #### [模板编译](https://github.com/sudathesis/sudathesis/wiki/%E5%9F%BA%E6%9C%AC%E8%AF%B4%E6%98%8E#%E6%A8%A1%E6%9D%BF%E7%BC%96%E8%AF%91)
 > #### [盲审格式](https://github.com/sudathesis/sudathesis/wiki/%E7%9B%B2%E5%AE%A1%E6%A0%BC%E5%BC%8F)
 ### * [文件介绍](https://github.com/sudathesis/sudathesis/wiki/%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
+#### 如果以前有使用Latex的经历，除需要关注图注表注以及模板的字体定义外，没有其他需要注意的，下面的常用介绍也不需细看。
 ### * 格式定义
 以下内容部分直接引用自[ucasthesis知识小站](https://github.com/mohuangrui/ucasthesis/wiki)，提供链接跳转。
 > #### 字体字号
