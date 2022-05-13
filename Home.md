@@ -11,16 +11,16 @@ sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用�
 ### * 格式定义
 以下内容部分直接引用自[ucasthesis知识小站](https://github.com/mohuangrui/ucasthesis/wiki)，提供链接跳转。
 > #### 字体字号
->> ##### [字体配置](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7#%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE)
->> ##### [常用字体修改](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7#%E5%B8%B8%E7%94%A8%E5%AD%97%E4%BD%93%E4%BF%AE%E6%94%B9)
->> ##### [特殊字符](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7#%E7%89%B9%E6%AE%8A%E5%AD%97%E7%AC%A6)
+>> ###### [字体配置](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7#%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE)
+>> ###### [常用字体修改](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7#%E5%B8%B8%E7%94%A8%E5%AD%97%E4%BD%93%E4%BF%AE%E6%94%B9)
+>> ###### [特殊字符](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7#%E7%89%B9%E6%AE%8A%E5%AD%97%E7%AC%A6)
 > #### 表格设置
->> ##### [表格常用形式](https://github.com/sudathesis/sudathesis/wiki/%E8%A1%A8%E6%A0%BC%E5%B8%B8%E7%94%A8%E5%BD%A2%E5%BC%8F) 
->> ##### [添加标注](https://github.com/mohuangrui/ucasthesis/wiki/%E8%A1%A8%E6%B3%A8%E5%9B%BE%E6%B3%A8#%E6%B7%BB%E5%8A%A0%E8%A1%A8%E6%B3%A8)
->> ##### [横排表格](https://github.com/mohuangrui/ucasthesis/wiki/%E6%A8%AA%E6%8E%92%E5%9B%BE%E8%A1%A8)
->> ##### [添加字表](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
->> ##### [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8)
->> ##### [子表引用](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
+>> ###### [表格常用形式](https://github.com/sudathesis/sudathesis/wiki/%E8%A1%A8%E6%A0%BC%E5%B8%B8%E7%94%A8%E5%BD%A2%E5%BC%8F) 
+>> ###### [添加标注](https://github.com/mohuangrui/ucasthesis/wiki/%E8%A1%A8%E6%B3%A8%E5%9B%BE%E6%B3%A8#%E6%B7%BB%E5%8A%A0%E8%A1%A8%E6%B3%A8)
+>> ###### [横排表格](https://github.com/mohuangrui/ucasthesis/wiki/%E6%A8%AA%E6%8E%92%E5%9B%BE%E8%A1%A8)
+>> ###### [添加字表](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
+>> ###### [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8)
+>> ###### [子表引用](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
 > #### [插入图片](https://github.com/sudathesis/sudathesis/wiki/%E6%8F%92%E5%85%A5%E5%9B%BE%E7%89%87)
 > #### [插入公式](https://github.com/sudathesis/sudathesis/wiki/%E6%8F%92%E5%85%A5%E5%85%AC%E5%BC%8F)
 > #### [数学环境](https://github.com/sudathesis/sudathesis/wiki/%E6%95%B0%E5%AD%A6%E7%8E%AF%E5%A2%83)
