@@ -24,7 +24,7 @@ sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用�
 >> ###### [横排表格](https://github.com/mohuangrui/ucasthesis/wiki/%E6%A8%AA%E6%8E%92%E5%9B%BE%E8%A1%A8)
 >> ###### [添加子表](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
 >> ###### [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8)
->> ###### [子表引用](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
+>> ###### [子表引用](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8%E5%BC%95%E7%94%A8)
 > #### 图片设置
 >> ###### [图片常用形式](https://github.com/sudathesis/sudathesis/wiki/%E5%9B%BE%E7%89%87%E5%B8%B8%E7%94%A8%E5%BD%A2%E5%BC%8F)
 >> ###### [添加图注](https://github.com/mohuangrui/ucasthesis/wiki/%E8%A1%A8%E6%B3%A8%E5%9B%BE%E6%B3%A8#%E6%B7%BB%E5%8A%A0%E5%9B%BE%E6%B3%A8)
