@@ -25,7 +25,7 @@ sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用�
 >> ###### [添加字表](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
 >> ###### [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8)
 >> ###### [子表引用](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
-> #### [插入图片](https://github.com/sudathesis/sudathesis/wiki/%E6%8F%92%E5%85%A5%E5%9B%BE%E7%89%87)
+> #### [图片设置](https://github.com/sudathesis/sudathesis/wiki/%E6%8F%92%E5%85%A5%E5%9B%BE%E7%89%87)
 > #### [插入公式](https://github.com/sudathesis/sudathesis/wiki/%E6%8F%92%E5%85%A5%E5%85%AC%E5%BC%8F)
 > #### [数学环境](https://github.com/sudathesis/sudathesis/wiki/%E6%95%B0%E5%AD%A6%E7%8E%AF%E5%A2%83)
 > #### [参考文献](https://github.com/sudathesis/sudathesis/wiki/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE)
