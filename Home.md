@@ -16,9 +16,9 @@ sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用�
 >> ###### [常用字体修改](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7#%E5%B8%B8%E7%94%A8%E5%AD%97%E4%BD%93%E4%BF%AE%E6%94%B9)
 >> ###### [特殊字符](https://github.com/sudathesis/sudathesis/wiki/%E5%AD%97%E4%BD%93%E5%AD%97%E5%8F%B7#%E7%89%B9%E6%AE%8A%E5%AD%97%E7%AC%A6)
 > #### 表格设置
-推荐使用[Tables Generator](https://www.tablesgenerator.com/)生成所需表格，表格添加标注，标签等可参考[表格常用形式](https://github.com/sudathesis/sudathesis/wiki/%E8%A1%A8%E6%A0%BC%E5%B8%B8%E7%94%A8%E5%BD%A2%E5%BC%8F)
+推荐使用[Tables Generator](https://www.tablesgenerator.com/)生成所需表格，表格添加标注，标签等可参考[表格常用形式](https://github.com/sudathesis/sudathesis/wiki/%E8%A1%A8%E6%A0%BC%E5%B8%B8%E7%94%A8%E5%BD%A2%E5%BC%8F)；此外，使用下面链接中的表格样式时，需要注意替换标注，将` \bicaption`修改为`\caption`
 >> ###### [表格常用形式](https://github.com/sudathesis/sudathesis/wiki/%E8%A1%A8%E6%A0%BC%E5%B8%B8%E7%94%A8%E5%BD%A2%E5%BC%8F) 
->> ###### [添加标注](https://github.com/mohuangrui/ucasthesis/wiki/%E8%A1%A8%E6%B3%A8%E5%9B%BE%E6%B3%A8#%E6%B7%BB%E5%8A%A0%E8%A1%A8%E6%B3%A8)
+>> ###### [添加表注](https://github.com/mohuangrui/ucasthesis/wiki/%E8%A1%A8%E6%B3%A8%E5%9B%BE%E6%B3%A8#%E6%B7%BB%E5%8A%A0%E8%A1%A8%E6%B3%A8)
 >> ###### [横排表格](https://github.com/mohuangrui/ucasthesis/wiki/%E6%A8%AA%E6%8E%92%E5%9B%BE%E8%A1%A8)
 >> ###### [添加字表](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%90%E5%9B%BE%E5%AD%90%E8%A1%A8#%E5%AD%90%E8%A1%A8)
 >> ###### [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8)
