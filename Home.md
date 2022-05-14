@@ -10,6 +10,7 @@ sudathesis项目源自于毕业论文写作需要，又因为LATEX高度适用�
 > #### [系统要求](https://github.com/sudathesis/sudathesis/wiki/%E5%9F%BA%E6%9C%AC%E8%AF%B4%E6%98%8E#%E7%B3%BB%E7%BB%9F%E8%A6%81%E6%B1%82)
 > #### [模板编译](https://github.com/sudathesis/sudathesis/wiki/%E5%9F%BA%E6%9C%AC%E8%AF%B4%E6%98%8E#%E6%A8%A1%E6%9D%BF%E7%BC%96%E8%AF%91)
 > #### [盲审格式](https://github.com/sudathesis/sudathesis/wiki/%E7%9B%B2%E5%AE%A1%E6%A0%BC%E5%BC%8F)
+> #### [基本代码格式](https://github.com/sudathesis/sudathesis/wiki/%E5%9F%BA%E6%9C%AC%E4%BB%A3%E7%A0%81%E6%A0%BC%E5%BC%8F)
 ### * [文件介绍](https://github.com/sudathesis/sudathesis/wiki/%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 #### 如果以前有使用Latex的经历，除需要关注图注表注以及模板的字体定义外，没有其他需要注意的，下面的常用介绍也不需细看。
 #### 请注意。在`Tex/Frontinfo.tex`和`Tex/Frontmatter`中存在多次设置相同信息，例如中英文标题、多位指导教师问题，有的在中间有`\\`，有的在末尾有`\\`，这只是为了满足排版要求，请注意。
